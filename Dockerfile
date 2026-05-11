@@ -11,7 +11,7 @@ COPY . .
 RUN npm run build
 
 # Stage 2: Final Execution Environment
-FROM python:3.1..7-slim-bookworm
+FROM python:3.11.7-slim-bookworm
 WORKDIR /app
 
 # Every apt-get MUST include --no-install-recommends per AQ Step 2 
