@@ -1,0 +1,10 @@
+fastapi==0.109.2
+uvicorn==0.27.1
+pydantic==2.6.1
+python-multipart==0.0.9
+# Spatial & Math dependencies
+numpy==1.26.4
+pandas==2.2.0
+# For C2Pa/Metadata handling
+python-jose==3.3.0
+cryptography==42.0.2
