@@ -4,7 +4,7 @@
 # Stage 1: Build the TypeScript logic
 FROM  node:20.11.0-bookworm-slim AS builder
 WORKDIR /app
-COPY page*.json ./
+COPY package*.json ./
 # 'npm ci' is used to ensure we follow the lockfile exactly 
 RUN npm ci
 COPY . . 
@@ -21,7 +21,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 
 # COPY built assets from the builder stage
 COPY --from=builder /app/dist ./static
-COPY requirements.txt
+COPY requirements.txt.
 RUN pip install --no-cache-dir -r requirements.txt
 
 COPY . . 
