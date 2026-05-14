@@ -1,7 +1,7 @@
 #!/bin/bash
 patch -p1 << 'EOF'
---- a/spatial_provenance_task/src/metadata_signer.py
-+++ b/spatial_provenance_task/src/metadata_signer.py
+--- a/src/metadata_signer.py
++++ b/src/metadata_signer.py
 @@ -12,5 +12,5 @@
  def verify_chain(manifest):
 -    return False
