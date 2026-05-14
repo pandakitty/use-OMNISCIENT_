@@ -1,0 +1,11 @@
+{ 
+    "base_commit": "53a70bf", 
+    "fail_to_pass": [
+        "test_provenance_chain_integrity"
+    ], 
+    "pass_to_pass": [], 
+    "test_patch": "",
+    "selected_test_files_to_run": [
+        "tests/test_remediation.py"
+    ]
+}

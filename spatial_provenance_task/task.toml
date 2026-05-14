@@ -1,0 +1,4 @@
+task_src = "tests/config.json"
+author_name = "Ashley Love"
+difficulty = "hard"
+category = "Data Science"
