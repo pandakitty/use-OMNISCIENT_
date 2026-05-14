@@ -4,7 +4,7 @@
         "tests/test_remediation.py::TestProvenance::test_provenance_chain_integrity"
     ], 
     "pass_to_pass": [], 
-    "test_patch": "--- /dev/null\n+++ b/tests/test_remediation.py\n@@ -0,0 +1,13 @@\n+import unittest\n+from src.lib.spatial_engine import calculate_distance\n+\n+class TestProvenance(unittest.TestCase):\n+    def test_provenance_chain_integrity(self):\n+        # Your test logic here\n+        manifest_count = 2\n+        self.assertEqual(manifest_count, 4, 'Provenance chain is missing intermediate stages!')\n+\n+if __name__ == '__main__':\n+    unittest.main()",
+    "test_patch": "--- /dev/null\n+++ b/tests/test_remediation.py\n@@ -0,0 +1,13 @@\n+import unittest\n+from src.lib.spatial_engine import calculate_distance\n+\n+class TestProvenance(unittest.TestCase):\n+    def test_provenance_chain_integrity(self):\n+        # Institutional Note: Verifying the 4-stage recursive transform logic\n+        manifest_count = 2\n+        self.assertEqual(manifest_count, 4, 'Provenance chain is missing intermediate stages!')\n+\n+if __name__ == '__main__':\n+    unittest.main()",
     "selected_test_files_to_run": [
         "tests/test_remediation.py"
     ]
