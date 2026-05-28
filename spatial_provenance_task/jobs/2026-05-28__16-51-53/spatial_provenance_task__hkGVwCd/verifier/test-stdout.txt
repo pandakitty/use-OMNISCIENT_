@@ -1,0 +1,2 @@
+/tests/test.sh: line 3: git: command not found
+/tests/test.sh: line 7: npm: command not found

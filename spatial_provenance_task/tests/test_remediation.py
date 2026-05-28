@@ -1,14 +1,14 @@
 import unittest
-# Import your actual coordinate engine
-from src.engine import transformation_coordinates 
+# Update this import path based on the actual file structure in your src/ folder
+from src.lib.spatial_engine import get_manifest_count 
 
-class TestProvenance(unittest.TestCase):
+class TestRemediation(unittest.TestCase):
     def test_provenance_chain_integrity(self):
-        # 1. Run a 4-stage transformation using your real function
-        manifest = transformation_coordinates.run_recursive_transform(stages=4)
+        # Call the actual function from your engine
+        manifest_count = get_manifest_count() 
         
-        # 2. Extract the actual count from the result
-        manifest_count = len(manifest.get('chain', []))
-        
-        # 3. Assert that it actually equals 4
-        self.assertEqual(manifest_count, 4, "Provenance chain is missing intermediate stages!")
+        # This will now check the real value returned by your code
+        self.assertEqual(manifest_count, 4, 'Provenance chain is missing intermediate stages!')
+
+if __name__ == '__main__':
+    unittest.main()

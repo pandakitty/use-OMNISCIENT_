@@ -1,0 +1,2 @@
+Skipping image OS validation for hb__spatial_provenance_task: docker inspect returned 1
+Trial spatial_provenance_task__hkGVwCd failed: No reward file found at jobs/2026-05-28__16-51-53/spatial_provenance_task__hkGVwCd/verifier/reward.txt or jobs/2026-05-28__16-51-53/spatial_provenance_task__hkGVwCd/verifier/reward.json
