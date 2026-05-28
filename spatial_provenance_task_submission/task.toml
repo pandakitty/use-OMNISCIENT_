@@ -1,0 +1,5 @@
+task_id = "spatial_provenance_v1"
+task_src = "tests/config.json"
+author_name = "Ashe Love"
+difficulty = "hard"
+category = "Blockchain/C2PA"
